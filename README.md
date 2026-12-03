@@ -31,7 +31,7 @@ I'm a **Computer Science student at the University of Sindh, Jamshoro**, and the
 
 | 📦 Installs | 👥 Daily Active Users | ⭐ Avg. Rating |
 |:---:|:---:|:---:|
-| **1K+** | **200+** | **4.8★** |
+| **5K+** | **200+** | **4.8★** |
 
 </div>
 
